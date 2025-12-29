@@ -25,8 +25,8 @@ A Python tool for joining Roblox groups using multiple accounts with proxy suppo
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/spokeoner/joingroup.git
-cd joingroup
+git clone https://github.com/spokeoner/GroupJoiner.git
+cd GroupJoiner
 ```
 
 2. Install dependencies:
